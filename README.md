@@ -46,6 +46,7 @@ previous exchange rates, currency names and nominal values.
 - `.gitignore` — excluded files and directories
 
 #how to run
+
 1.clone the repository
 2.install dependencies
 3.launch Jupyter Notebook
