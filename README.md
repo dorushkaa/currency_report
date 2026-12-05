@@ -51,3 +51,9 @@ previous exchange rates, currency names and nominal values.
 2.install dependencies
 3.launch Jupyter Notebook
 4.run the project
+
+#example output 
+
+You can download a sample generated report here:
+
+[Download sample Excel report](currency_report.xlsx)
